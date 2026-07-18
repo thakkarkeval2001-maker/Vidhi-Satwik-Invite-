@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vidhi &amp; Satwik | Shrifal Ceremony</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Cinzel:wght@400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-deep:#0e2436;
+    --navy:#1c3a52;
+    --navy-light:#2a4d68;
+    --ivory:#f4ecda;
+    --stone:#e9dfc7;
+    --gold:#c9a768;
+    --gold-soft:#e3c98f;
+    --blush:#e79aa6;
+    --leaf:#5f7a52;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background: linear-gradient(180deg, #0a1b28 0%, #0e2436 100%);
+    font-family:'Jost', sans-serif;
+    color: var(--ivory);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-bottom:60px;
+    overflow-x:hidden;
+  }
+
+  /* ---------- HERO ARCH ---------- */
+  .hero{
+    position:relative;
+    width:100%;
+    max-width:520px;
+    padding:36px 20px 0;
+  }
+  .arch-frame{
+    position:relative;
+    width:100%;
+    border-radius: 160px 160px 8px 8px;
+    background: linear-gradient(180deg, #fbf6ea 0%, #ecdfc2 100%);
+    padding:14px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+  }
+  .arch-inner{
+    border-radius: 145px 145px 4px 4px;
+    background: radial-gradient(ellipse at 50% 0%, #24425c 0%, #142a3c 65%, #0e2030 100%);
+    padding: 54px 26px 40px;
+    position:relative;
+    overflow:hidden;
+    min-height:520px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+  }
+  .stars{
+    position:absolute; inset:0;
+    background-image:
+      radial-gradient(1.5px 1.5px at 20% 15%, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 75% 10%, #fff, transparent),
+      radial-gradient(1px 1px at 40% 30%, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 85% 35%, #fff, transparent),
+      radial-gradient(1px 1px at 10% 45%, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 60% 20%, #fff, transparent),
+      radial-gradient(1px 1px at 30% 55%, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 90% 60%, #fff, transparent);
+    opacity:0.6;
+  }
+  .fern{
+    position:absolute; top:8px; font-size:64px; opacity:0.5; filter: sepia(0.3) saturate(1.5) hue-rotate(50deg);
+    line-height:1;
+  }
+  .fern.left{left:-6px; transform: scaleX(-1) rotate(8deg);}
+  .fern.right{right:-6px; transform: rotate(8deg);}
+
+  .eyebrow{
+    position:relative;
+    letter-spacing:5px;
+    font-size:12px;
+    color: var(--gold-soft);
+    margin-bottom:10px;
+    text-transform:uppercase;
+  }
+  .script{
+    position:relative;
+    font-family:'Cormorant Garamond', serif;
+    font-style:italic;
+    font-weight:500;
+    font-size:44px;
+    color:#fdf8ec;
+  }
+  .ceremony-label{
+    position:relative;
+    font-family:'Cinzel', serif;
+    letter-spacing:6px;
+    font-size:13px;
+    color: var(--stone);
+    margin-top:6px;
+  }
+  .divider{
+    position:relative;
+    width:120px; height:1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 26px 0 22px;
+  }
+  .invite-copy{
+    position:relative;
+    font-size:12.5px;
+    letter-spacing:2px;
+    color: var(--stone);
+    line-height:1.9;
+    text-transform:uppercase;
+  }
+  .names{
+    position:relative;
+    font-family:'Cinzel', serif;
+    font-size:30px;
+    color: var(--gold-soft);
+    margin:14px 0;
+    letter-spacing:2px;
+  }
+  .parents{
+    position:relative;
+    font-size:11.5px;
+    letter-spacing:1.5px;
+    color: var(--stone);
+    line-height:1.8;
+    text-transform:uppercase;
+    opacity:0.85;
+  }
+  .with-label{
+    position:relative;
+    font-family:'Cormorant Garamond', serif;
+    font-style:italic;
+    font-size:16px;
+    color: var(--gold-soft);
+    margin:10px 0;
+  }
+  .datetime{
+    position:relative;
+    margin-top:28px;
+    font-family:'Cinzel', serif;
+    font-size:16px;
+    letter-spacing:2px;
+    color:#fdf8ec;
+    line-height:2;
+  }
+  .datetime .day{
+    display:block;
+    font-size:12px;
+    letter-spacing:4px;
+    color: var(--gold-soft);
+    margin-bottom:4px;
+  }
+
+  /* ---------- LOCATIONS ---------- */
+  .locations{
+    width:100%;
+    max-width:520px;
+    padding: 46px 20px 0;
+  }
+  .section-title{
+    text-align:center;
+    font-family:'Cinzel', serif;
+    letter-spacing:5px;
+    font-size:14px;
+    color: var(--gold-soft);
+    text-transform:uppercase;
+    margin-bottom:28px;
+  }
+  .section-title:before, .section-title:after{
+    content:"";
+  }
+  .card{
+    background: linear-gradient(180deg, #17324a 0%, #102436 100%);
+    border:1px solid rgba(201,167,104,0.35);
+    border-radius:14px;
+    padding:26px 24px;
+    margin-bottom:22px;
+    position:relative;
+  }
+  .card-tag{
+    display:inline-block;
+    font-family:'Cinzel', serif;
+    font-size:10.5px;
+    letter-spacing:3px;
+    color: var(--navy-deep);
+    background: var(--gold-soft);
+    padding:5px 12px;
+    border-radius:20px;
+    text-transform:uppercase;
+    margin-bottom:14px;
+  }
+  .card h3{
+    font-family:'Cormorant Garamond', serif;
+    font-weight:600;
+    font-size:26px;
+    color:#fdf8ec;
+    margin-bottom:8px;
+  }
+  .card p.addr{
+    font-size:13.5px;
+    color: var(--stone);
+    line-height:1.7;
+    margin-bottom:8px;
+  }
+  .card p.timing{
+    font-size:12.5px;
+    color: var(--gold-soft);
+    letter-spacing:1px;
+    margin-bottom:18px;
+  }
+  .map-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background: transparent;
+    border:1px solid var(--gold);
+    color: var(--gold-soft);
+    text-decoration:none;
+    font-size:12.5px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    padding:11px 18px;
+    border-radius:30px;
+    transition: background 0.25s ease, color 0.25s ease;
+  }
+  .map-btn:hover{
+    background: var(--gold-soft);
+    color: var(--navy-deep);
+  }
+  .map-btn svg{width:14px; height:14px; fill:currentColor;}
+
+  .map-frame{
+    margin-top:16px;
+    border-radius:10px;
+    overflow:hidden;
+    border:1px solid rgba(201,167,104,0.3);
+  }
+  .map-frame iframe{
+    width:100%;
+    height:180px;
+    display:block;
+    border:0;
+    filter: grayscale(0.15) contrast(1.05);
+  }
+
+  footer{
+    margin-top:20px;
+    text-align:center;
+    font-family:'Cormorant Garamond', serif;
+    font-style:italic;
+    font-size:15px;
+    color: var(--stone);
+    opacity:0.75;
+    padding:0 30px;
+  }
+
+  @media (max-width:420px){
+    .script{font-size:36px;}
+    .names{font-size:24px;}
+    .arch-inner{padding:44px 18px 34px;}
+    .fern{font-size:46px;}
+  }
+</style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="arch-frame">
+      <div class="arch-inner">
+        <div class="stars"></div>
+        <div class="fern left">🌿</div>
+        <div class="fern right">🌿</div>
+
+        <div class="eyebrow">|| Shree Ganeshay Namah ||</div>
+        <div class="script">Shrifal</div>
+        <div class="ceremony-label">Ceremony &nbsp;·&nbsp; Vidhi</div>
+
+        <div class="divider"></div>
+
+        <div class="invite-copy">We invite you to the<br>Shrifal Ceremony of our daughter</div>
+        <div class="names">Vidhi</div>
+        <div class="parents">D/o Mrs. Sohiniben Thakkar &amp;<br>Mr. Ashokbhai Thakkar</div>
+
+        <div class="with-label">with</div>
+
+        <div class="names">Satwik</div>
+        <div class="parents">S/o Mrs. Kirtidaben Rayjada &amp;<br>Mr. Pankajbhai Rayjada</div>
+
+        <div class="datetime">
+          <span class="day">Sunday</span>
+          19 July, 2026 &nbsp;·&nbsp; 11:00 AM
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="locations">
+    <div class="section-title">Where to find us</div>
+
+    <!-- Home / Puja Venue -->
+    <div class="card">
+      <span class="card-tag">Puja &amp; Vidhi</span>
+      <h3>At Home</h3>
+      <p class="addr">2, Maharshi Ravindranath Tagore Society,<br>Opp. PT College, Paldi, Ahmedabad</p>
+      <p class="timing">Sunday, 19 July · 11:00 AM</p>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=2%2C%20Maharshi%20Ravindranath%20Tagore%20Society%2C%20Opp%20PT%20College%2C%20Paldi%2C%20Ahmedabad" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2C7.6 2 4 5.6 4 10c0 5.4 8 12 8 12s8-6.6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 110-6 3 3 0 010 6z"/></svg>
+        Get Directions
+      </a>
+      <div class="map-frame">
+        <iframe loading="lazy" src="https://www.google.com/maps?q=2,+Maharshi+Ravindranath+Tagore+Society,+Opp+PT+College,+Paldi,+Ahmedabad&output=embed"></iframe>
+      </div>
+    </div>
+
+    <!-- Lunch Venue -->
+    <div class="card">
+      <span class="card-tag">Lunch</span>
+      <h3>Gwalbhog</h3>
+      <p class="addr">Sindhubhavan Road, Ahmedabad</p>
+      <p class="timing">Sunday, 19 July · Post Ceremony</p>
+      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Gwalbhog%20Sindhubhavan%20Road%20Ahmedabad" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2C7.6 2 4 5.6 4 10c0 5.4 8 12 8 12s8-6.6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 110-6 3 3 0 010 6z"/></svg>
+        Get Directions
+      </a>
+      <div class="map-frame">
+        <iframe loading="lazy" src="https://www.google.com/maps?q=Gwalbhog,+Sindhubhavan+Road,+Ahmedabad&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <footer>With love and blessings,<br>The Thakkar &amp; Rayjada Families</footer>
+
+</body>
+</html>
